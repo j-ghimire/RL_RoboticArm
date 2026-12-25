@@ -1,0 +1,1 @@
+controller_joint_names: ['leftfinger_joint', 'rotating_joint', 'shoulder_joint', 'arms_joint', ]
